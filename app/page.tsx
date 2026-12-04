@@ -17,6 +17,7 @@ import {
   boardOfficers,
   boardMembers,
 } from "@/data/content";
+import GiftDrive from "./components/GiftDrive";
 import NewsletterForm from "./components/NewsletterForm";
 import HolidayBanner, { Snow } from "./components/HolidayBanner";
 import { newsArticles } from "@/data/news";
@@ -115,6 +116,7 @@ export default function Home() {
             <div className="mt-6">
               <a href={nextEvent.registerUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full bg-bitcoin-orange px-8 py-3 font-heading text-sm font-bold uppercase tracking-wider text-navy-black transition hover:brightness-110">{nextEvent.registerLabel}</a>
             </div>
+            <GiftDrive />
             {nextEvent.speakers[0] && (
               <EventSpeaker
                 name={nextEvent.speakers[0].name}
