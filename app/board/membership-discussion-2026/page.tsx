@@ -11,7 +11,42 @@ export const metadata: Metadata = {
 // they are easy to edit as decisions get made.
 const sections = [
   {
-    title: "Where Colin and Brandon landed (Oct 23 and Oct 26)",
+    title: "Latest: decisions from the Nov 23 committee meeting",
+    points: [
+      "Four levels adopted: Our Network (anyone who follows us), Community Members (free; newsletter, Slack or an event RSVP; about 1,200), Supporters (paid yearly), and Sponsors (companies).",
+      "\"Community Members\" gives us an honest, countable number for the website and marketing (1,200+), instead of the ~30 paid members.",
+      "The $10 a month option is dropped. Risk of people joining for one month to get an event discount.",
+      "Supporters give yearly: $25 entry, $100 core (event discounts and a t-shirt), and $250+ for larger gifts. Exact perks per level still to be defined.",
+      "T-shirts become the lead supporter perk, a new one each year. The NFT stays as a secondary collectible.",
+      "Name tags, Blockchain Academy course access, and event discounts continue.",
+      "Launch: announce at the holiday party with a QR code for sign-ups, and add a Community section to the website showing the 1,200+ count, supporters (with permission), and sponsors.",
+    ],
+  },
+  {
+    title: "Since then (late Nov - Dec)",
+    points: [
+      "Holiday party set: Tuesday, December 15, 5:30-9:00 PM at Vandalia Tower, with Eventbrite registration and a toy and food drive for Minnesota families. Live on the website.",
+      "Community levels one-pager updated to match: 1,200+ community, supporters at $25 / $100 / more yearly. It's on the board page with the SWC proposal.",
+      "T-shirt options researched. Bonfire: free print-on-demand store, one shirt at a time, ships direct to the buyer, about $17-23 base cost per shirt, supports percentage promo codes (e.g. 25% off for supporters), and lower fees for verified nonprofits. Zeffy: has its own fee-free online store with sizes, good for a pre-order batch from a local printer. Zeffy has no Printful or Printify connection.",
+      "Stickers: simplified to just two, a Supporter sticker and a Sponsor sticker, dated by year. About $100-200 for a first order.",
+      "Name tags: idea to put the sponsor's logo on all attendee tags at events as a sponsorship benefit, plus a durable tag for supporters.",
+      "2027 NFT theme proposed: \"Shields Up,\" continuing the space series (To the Moon 2024, Let's Go 2025, Embark 2026). Covers security, resilience and being ready for anything. Three rough visual concepts drafted; the crest version doubles as the shirt and sticker art.",
+    ],
+  },
+  {
+    title: "Open items for the Dec 8 board meeting",
+    points: [
+      "Confirm the four levels and the $25 / $100 / $250+ supporter amounts.",
+      "Assign perks to each supporter amount (shirt at $100? sticker at $25?).",
+      "Pick the t-shirt route: Bonfire (no handling) or a Zeffy pre-order and bulk local print (better shirts, some handling). Andy and Ben-Collins have vendor options.",
+      "Confirm \"Shields Up\" as the 2027 theme for the NFT, shirt and stickers.",
+      "Prep the holiday party sign-up: QR code to Zeffy and a supporter table.",
+      "Build the website Community page (Brandon and Colin to draft copy).",
+      "Ask Zeffy support how to show the shirt's value on tax receipts (\"advantage amount\").",
+    ],
+  },
+  {
+    title: "Background: where Colin and Brandon landed (Oct 23 and Oct 26)",
     points: [
       "Direction: keep doing what we're doing, and do it better. Brandon moved away from building a \"club\" because it matches the Minnestar model (people support the organization because of what it does), it matches who we have in leadership today, and we can still add club-like touches if it feels right.",
       "Build value first. If the events, speakers, and partnerships are strong, people will want to join and give.",
@@ -119,7 +154,7 @@ const sections = [
     ],
   },
   {
-    title: "Monthly payment option (Zeffy)",
+    title: "Monthly payment option (Zeffy) - dropped Nov 23",
     points: [
       "Zeffy can't split the $99 into installments or quarterly payments. A $10 a month membership is set up next to the $99 yearly one as its own product, which renews every month until the member cancels. It isn't published yet.",
       "$10 a month is $120 a year, about $21 more than $99. Brandon likes that: it meets people where they are, and even a member who drops off midyear still pays something.",
@@ -129,7 +164,7 @@ const sections = [
     ],
   },
   {
-    title: "Questions to settle",
+    title: "Earlier questions (October)",
     points: [
       "Lower the bar, sell more, or both? Is a lower tier worth the extra work?",
       "Test the $10 a month option for 2027? When does it go live?",
@@ -147,7 +182,7 @@ export default function MembershipDiscussionPage() {
         <div className="mx-auto max-w-3xl px-6">
           <h1 className="font-heading text-4xl font-extrabold text-white">Membership Discussion 2026</h1>
           <p className="mt-4 text-white/70">
-            Talking points for the membership committee. Internal reference only - not indexed and
+            Talking points for the membership committee. Last updated December 8, 2026. Internal reference only - not indexed and
             not linked from the public site.
           </p>
           <Link href="/board" className="mt-4 inline-block text-sm text-white/60 underline underline-offset-4 hover:text-white">
