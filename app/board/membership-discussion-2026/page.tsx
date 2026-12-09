@@ -44,14 +44,32 @@ const sections = [
     ],
   },
   {
-    title: "Open items for the Dec 8 board meeting",
+    title: "Board meeting, Dec 8: what the board heard and decided",
     points: [
-      "Present \"Shields Up\" as the 2027 NFT theme.",
-      "Present the two supporter levels ($100 Supporter, $25 Supporter Lite). The Nov 23 meeting also floated a $250+ level; decide whether it stays.",
-      "Set the supporter t-shirt discount (50% discussed) and the shirt price.",
-      "Prep the holiday party sign-up: QR code to Zeffy and a supporter table.",
-      "Build the website Community page (Brandon and Colin to draft copy).",
+      "Colin presented the four levels: Network, Member Community (1,200+, anyone who opts in, nothing required), Supporters ($100 a year, formerly \"members\"), and Sponsors.",
+      "Supporter perks presented: a t-shirt, event discounts, the option to be named on a supporter wall, and supporter-only events. Zeffy also keeps a \"give what you can\" option for anyone who wants to give without becoming a supporter.",
+      "The $25 Supporter Lite level from Dec 4 was not presented. Confirm whether it's dropped or folded into \"give what you can.\"",
+      "25 supporters today.",
+      "Shirts: Andy and Rafael pushed for a supporter-only shirt so supporters feel special. Agreed direction: two shirts. A Supporter shirt, available only to supporters all year, and a regular 2027 MNblockchain shirt anyone can buy anytime through print-on-demand.",
+      "Early supporters who join by a deadline get the supporter shirt free, through one bulk order to keep the cost down. Supporters who join later get a code to buy it at a discount or at cost.",
+      "Reasoning: the shirt costs about $20-25, but visible supporters bring more supporters, and a bigger community helps land sponsors, which is where the real money is.",
+      "Deadline not settled: Rafael said January 30, Colin said July 31.",
+      "Rafael will ask the owners of Just For Kicks (who also run the Bitcoin mine we tour) about making the shirts.",
+      "Launch: Brandon announces the program at the Dec 15 holiday party, with QR codes printed on the tables as well as on screen.",
+      "Ben-Collins is stepping down from the board (mostly in Texas in 2027). He has been on the membership committee.",
+    ],
+  },
+  {
+    title: "Open items (after the Dec 8 board meeting)",
+    points: [
+      "Set the free supporter shirt deadline (January 30 or July 31) and the discount after it.",
+      "Plan the two shirts: one bulk order for early supporters plus print-on-demand for everything else.",
+      "Confirm whether there is a $25 level, or only $100 plus \"give what you can.\"",
+      "Confirm \"Shields Up\" as the 2027 theme for the NFT and shirts. It was not discussed at the board meeting.",
+      "Print QR codes for the holiday party tables and screen.",
+      "Build the website Community page and a supporter wall (Brandon and Colin to draft copy).",
       "Ask Zeffy support how to show supporter perks on tax receipts (\"advantage amount\").",
+      "Colin and Brandon meet Friday, Dec 11, to settle these.",
     ],
   },
   {
@@ -191,7 +209,7 @@ export default function MembershipDiscussionPage() {
         <div className="mx-auto max-w-3xl px-6">
           <h1 className="font-heading text-4xl font-extrabold text-white">Membership Discussion 2026</h1>
           <p className="mt-4 text-white/70">
-            Talking points for the membership committee. Last updated December 8, 2026. Internal reference only - not indexed and
+            Talking points for the membership committee. Last updated December 8, 2026 (after the board meeting). Internal reference only - not indexed and
             not linked from the public site.
           </p>
           <Link href="/board" className="mt-4 inline-block text-sm text-white/60 underline underline-offset-4 hover:text-white">
