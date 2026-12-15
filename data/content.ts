@@ -224,7 +224,7 @@ export const sponsors = [
 export const membershipTiers = [
   {
     name: "Supporter",
-    price: "$100 / year",
+    price: "$99 / year",
     perks: [
       "Exclusive annual MNblockchain Supporter NFT",
       "Discount on the Supporter t-shirt",
