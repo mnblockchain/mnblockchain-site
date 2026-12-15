@@ -227,7 +227,8 @@ export const membershipTiers = [
     price: "$99 / year",
     perks: [
       "Exclusive annual MNblockchain Supporter NFT",
-      "Discount on the Supporter t-shirt",
+      "Free Supporter t-shirt, mailed to you, when you join by January 31, 2027 (discounted after that). Renewing? Renew by your anniversary date to get yours",
+      "Exclusive discounts from our partners",
       "Supporter pricing on all paid events",
       "Supporter-only events",
       "Option to be named on our supporter wall",
