@@ -60,19 +60,6 @@ export default function MembershipPage() {
             than the price tag suggests. Every supporter is a real part of how far we can take
             this, not just a name on a list.
           </p>
-          <div className="mt-8 max-w-2xl rounded-2xl border border-brand-blue/30 bg-brand-blue/5 p-6">
-            <p className="text-xs font-bold uppercase tracking-widest text-brand-blue">
-              Already part of the community?
-            </p>
-            <p className="mt-2 font-heading text-lg font-bold text-navy-black">
-              Everyone who shares their info with us is a Member.
-            </p>
-            <p className="mt-2 text-sm leading-relaxed text-slate">
-              Subscribe to our newsletter, join Slack or attend an event and you&rsquo;re part of
-              our Member Community. It&rsquo;s free, and you&rsquo;re added automatically. Supporters
-              are the members who also give, and get perks in return.
-            </p>
-          </div>
           <div className="mx-auto mt-8 grid max-w-md gap-6">
             {membershipTiers.map((tier) => (
               <div
