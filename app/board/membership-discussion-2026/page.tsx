@@ -62,6 +62,7 @@ const sections = [
   {
     title: "Open items (after the Dec 8 board meeting)",
     points: [
+      "Update Dec 15: the Supporter price is $99 a year, matching the Zeffy form. Earlier notes on this page that say $100 are the record of those meetings.",
       "Set the free supporter shirt deadline (January 30 or July 31) and the discount after it.",
       "Plan the two shirts: one bulk order for early supporters plus print-on-demand for everything else.",
       "Confirm whether there is a $25 level, or only $100 plus \"give what you can.\"",
