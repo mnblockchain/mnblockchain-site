@@ -5,15 +5,15 @@ import { membershipTiers } from "@/data/content";
 import ZeffySignup from "./ZeffySignup";
 
 export const metadata: Metadata = {
-  title: "Membership - MNblockchain",
-  description: "MNblockchain membership tiers and benefits.",
+  title: "Supporters - MNblockchain",
+  description: "Become an MNblockchain Supporter and get supporter perks. Everyone who shares their info with us is already part of our free Member Community.",
 };
 
 // TODO(Colin): hidden per request (2026-09-26) - bring back once ready.
 // Content/data is untouched, just not rendered.
 const SHOW_ALTERNATE_PAYMENT_METHODS = false;
 
-// One new NFT per membership year. Add the next one here when it's ready -
+// One new NFT per supporter year. Add the next one here when it's ready -
 // same images used on the (unlinked) /membership/nft claim page.
 const nftCollection = [
   { year: "2024", name: "From the Lakes to the Moon", image: "/membership/nft/2024-lakes-to-the-moon.jpg" },
@@ -36,12 +36,12 @@ export default function MembershipPage() {
         {/* Solid scrim so headline text stays legible over the photo collage. */}
         <div className="absolute inset-0 bg-navy-black/70" />
         <div className="relative mx-auto max-w-3xl px-6">
-          <Badge>Free monthly meetups, priority access to everything else</Badge>
+          <Badge>Free community for everyone, perks for supporters</Badge>
           <h1 className="mt-6 font-heading text-4xl font-extrabold text-white sm:text-5xl">
-            Membership
+            Become a Supporter
           </h1>
           <p className="mt-4 text-xl font-medium text-white/90">
-            Priority access, a real community, and a direct line into Minnesota&rsquo;s blockchain
+            Supporter perks, a real community, and a direct line into Minnesota&rsquo;s blockchain
             ecosystem.
           </p>
         </div>
@@ -49,16 +49,30 @@ export default function MembershipPage() {
 
       <section className="bg-white py-20">
         <div className="mx-auto max-w-4xl px-6">
-          <SectionLabel>Membership</SectionLabel>
+          <SectionLabel>Supporters</SectionLabel>
           <h2 className="font-heading text-3xl font-extrabold text-navy-black">
-            Belong to Minnesota&rsquo;s Blockchain Community
+            Support Minnesota&rsquo;s Blockchain Community
           </h2>
           <p className="mt-4 max-w-2xl text-slate">
-            As a volunteer-run nonprofit, membership dues go straight back into keeping our events
-            free, bringing in great speakers, and growing this community - that support matters
-            more than the price tag suggests. Every member is a real part of how far we can take
+            A supporter is someone who gives to MNblockchain and gets supporter perks. As a
+            volunteer-run nonprofit, every gift goes straight back into keeping our events free,
+            bringing in great speakers, and growing this community - that support matters more
+            than the price tag suggests. Every supporter is a real part of how far we can take
             this, not just a name on a list.
           </p>
+          <div className="mt-8 max-w-2xl rounded-2xl border border-brand-blue/30 bg-brand-blue/5 p-6">
+            <p className="text-xs font-bold uppercase tracking-widest text-brand-blue">
+              Already part of the community?
+            </p>
+            <p className="mt-2 font-heading text-lg font-bold text-navy-black">
+              Everyone who shares their info with us is a Member.
+            </p>
+            <p className="mt-2 text-sm leading-relaxed text-slate">
+              Subscribe to our newsletter, join Slack or attend an event and you&rsquo;re part of
+              our Member Community. It&rsquo;s free, and you&rsquo;re added automatically. Supporters
+              are the members who also give, and get perks in return.
+            </p>
+          </div>
           <div className="mx-auto mt-8 grid max-w-md gap-6">
             {membershipTiers.map((tier) => (
               <div
@@ -78,7 +92,7 @@ export default function MembershipPage() {
                 <ul className="mt-6 space-y-3">
                   {tier.perks.map((perk) => (
                     <li key={perk} className={`flex gap-2 text-sm ${tier.featured ? "text-white/80" : "text-slate"}`}>
-                      <span className="text-navy-black">✦</span>
+                      <span className={tier.featured ? "text-brand-blue" : "text-navy-black"}>✦</span>
                       {perk}
                     </li>
                   ))}
@@ -92,13 +106,13 @@ export default function MembershipPage() {
               A New Collectible Every Year
             </p>
             <h3 className="mt-2 font-heading text-2xl font-extrabold text-navy-black">
-              The Member NFT Collection
+              The Supporter NFT Collection
             </h3>
             <div className="mt-6 grid grid-cols-3 gap-4 sm:gap-6">
               {nftCollection.map((nft) => (
                 <div key={nft.year}>
                   <div className="relative aspect-square overflow-hidden rounded-xl border border-slate-200 shadow-sm">
-                    <Image src={nft.image} alt={`${nft.year} MNblockchain Membership NFT: ${nft.name}`} fill sizes="(min-width: 640px) 200px, 33vw" className="object-cover" />
+                    <Image src={nft.image} alt={`${nft.year} MNblockchain Supporter NFT: ${nft.name}`} fill sizes="(min-width: 640px) 200px, 33vw" className="object-cover" />
                   </div>
                   <p className="mt-2 text-xs font-bold uppercase tracking-widest text-slate">{nft.year}</p>
                 </div>
@@ -132,14 +146,15 @@ export default function MembershipPage() {
               <p className="mt-6 text-center text-xs text-slate">
                 Paying via USDC on Coinbase? Send to{" "}
                 <span className="font-mono">0x6c680fEa814196C07D0E9C72dAA6013842Ac23ec</span> and email{" "}
-                connect@mnblockchain.org so we can activate your membership.
+                connect@mnblockchain.org so we can activate your supporter perks.
               </p>
             </div>
           )}
 
           <p className="mt-10 text-center text-sm text-slate">
-            All of our monthly meetups remain free and open to everyone; membership adds priority
-            access and deeper involvement.
+            All of our monthly meetups remain free and open to everyone. Can&rsquo;t commit to a
+            full year? Add a gift of any size in the form above. Supporting adds perks and deeper
+            involvement.
           </p>
         </div>
       </section>

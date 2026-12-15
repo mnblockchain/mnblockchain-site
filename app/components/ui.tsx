@@ -92,7 +92,7 @@ export function MemberPerk({
           <p className="mt-1 text-sm leading-relaxed text-slate">{detail}</p>
         </div>
         <div className="flex-shrink-0">
-          <PrimaryButton href="/membership">Become a Member</PrimaryButton>
+          <PrimaryButton href="/membership">Become a Supporter</PrimaryButton>
         </div>
       </div>
     );
@@ -102,7 +102,7 @@ export function MemberPerk({
       <p className="font-heading text-lg font-bold text-navy-black">{headline}</p>
       <p className="mt-1 text-sm leading-relaxed text-slate">{detail}</p>
       <div className="mt-3">
-        <PrimaryButton href="/membership">Become a Member</PrimaryButton>
+        <PrimaryButton href="/membership">Become a Supporter</PrimaryButton>
       </div>
     </div>
   );

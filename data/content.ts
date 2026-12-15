@@ -223,12 +223,15 @@ export const sponsors = [
 // wanted.
 export const membershipTiers = [
   {
-    name: "Annual Membership",
-    price: "$99 / year",
+    name: "Supporter",
+    price: "$100 / year",
     perks: [
-      "Exclusive MNblockchain Membership NFT",
-      "Special member pricing on all paid events",
-      "Members-only events",
+      "Exclusive annual MNblockchain Supporter NFT",
+      "Discount on the Supporter t-shirt",
+      "Supporter pricing on all paid events",
+      "Supporter-only events",
+      "Option to be named on our supporter wall",
+      "Supporter sticker for events",
       "15 free courses via partner The Blockchain Academy",
     ],
     featured: true,

@@ -23,7 +23,7 @@ export default function ZeffySignup() {
       <div data-zeffy-embed-fallback style={{ display: "none" }}>
         <div style={{ position: "relative", overflow: "hidden", height: 450, width: "100%", paddingTop: 450 }}>
           <iframe
-            title="MNblockchain Membership signup, powered by Zeffy"
+            title="MNblockchain Supporter signup, powered by Zeffy"
             style={{ position: "absolute", border: 0, top: 0, left: 0, bottom: 0, right: 0, width: "100%", height: "100%" }}
             data-zeffy-embed-src={`https://www.zeffy.com${ZEFFY_FORM_PATH}`}
             {...{ allowpaymentrequest: "true", allowtransparency: "true" }}
