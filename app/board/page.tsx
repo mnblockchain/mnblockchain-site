@@ -32,7 +32,7 @@ const pages = [
   },
   {
     title: "Membership NFT Claim",
-    href: "/membership/nft",
+    href: "/supporters/nft",
     blurb: "The page members use to claim their yearly Membership NFT through DropChain.",
   },
   {

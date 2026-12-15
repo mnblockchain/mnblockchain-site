@@ -20,6 +20,10 @@ const nextConfig: NextConfig = {
       { source: "/2023/09/27/and-the-winner-is", destination: "/news/pitch-night-2023-evergreen-miner", permanent },
       { source: "/2023/10/25/what-a-day-thank-yous-for-mondays-web3-law-conference", destination: "/news/web3-law-conference-wrap-up", permanent },
 
+      // Membership became Supporters (Dec 2026): keep old links, QR codes and emails working
+      { source: "/membership", destination: "/supporters", permanent },
+      { source: "/membership/nft", destination: "/supporters/nft", permanent },
+
       // Core pages
       { source: "/mission", destination: "/about", permanent },
       { source: "/mission_vision", destination: "/about", permanent },
@@ -29,14 +33,14 @@ const nextConfig: NextConfig = {
       { source: "/contact-us", destination: "/contact", permanent },
       { source: "/get-involved-with-minnesota-blockchain", destination: "/get-involved", permanent },
       { source: "/join_us", destination: "/get-involved", permanent },
-      { source: "/membership-confirmation", destination: "/membership", permanent },
-      { source: "/2025-member-nft", destination: "/membership/nft", permanent },
-      { source: "/donation", destination: "/membership", permanent },
-      { source: "/donation-received", destination: "/membership", permanent },
-      { source: "/donation-failed", destination: "/membership", permanent },
-      { source: "/donation-elements", destination: "/membership", permanent },
-      { source: "/donations/:path*", destination: "/membership", permanent },
-      { source: "/donor-dashboard", destination: "/membership", permanent },
+      { source: "/membership-confirmation", destination: "/supporters", permanent },
+      { source: "/2025-member-nft", destination: "/supporters/nft", permanent },
+      { source: "/donation", destination: "/supporters", permanent },
+      { source: "/donation-received", destination: "/supporters", permanent },
+      { source: "/donation-failed", destination: "/supporters", permanent },
+      { source: "/donation-elements", destination: "/supporters", permanent },
+      { source: "/donations/:path*", destination: "/supporters", permanent },
+      { source: "/donor-dashboard", destination: "/supporters", permanent },
       { source: "/privacy-policy", destination: "/privacy", permanent },
       { source: "/privacy-policy-2", destination: "/privacy", permanent },
 

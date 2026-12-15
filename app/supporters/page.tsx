@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 const SHOW_ALTERNATE_PAYMENT_METHODS = false;
 
 // One new NFT per supporter year. Add the next one here when it's ready -
-// same images used on the (unlinked) /membership/nft claim page.
+// same images used on the (unlinked) /supporters/nft claim page.
 const nftCollection = [
   { year: "2024", name: "From the Lakes to the Moon", image: "/membership/nft/2024-lakes-to-the-moon.jpg" },
   { year: "2025", name: "Let's Go", image: "/membership/nft/2025-lets-go.jpg" },

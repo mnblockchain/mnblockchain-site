@@ -6,7 +6,7 @@ const quickLinks = [
   { label: "About", href: "/about" },
   { label: "Events", href: "/events" },
   { label: "Sponsors", href: "/sponsors" },
-  { label: "Membership", href: "/membership" },
+  { label: "Supporters", href: "/supporters" },
   { label: "Policy", href: "/policy" },
   { label: "News", href: "/news" },
   { label: "Get Involved", href: "/get-involved" },
