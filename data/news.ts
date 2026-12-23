@@ -18,6 +18,32 @@ export type NewsArticle = {
 
 export const newsArticles: NewsArticle[] = [
   {
+    slug: "holiday-party-2026",
+    title: "Pics From Our 4th Annual Holiday Party 🎄",
+    date: "2026-12-17",
+    dateLabel: "December 17, 2026",
+    author: "MNblockchain",
+    category: "News",
+    image: "/news/holiday-party-2026-3.jpg",
+    excerpt: "Blackjack, Plinko, a toy and food drive, and a look ahead to 2027.",
+    body: [
+      "We gathered to honor the year, give out prizes, and eat, eat, eat!",
+      "🎄We had a terrific time at our 4th annual holiday party 🥳",
+      "Socializing, seasonal treats, and the year-end presentation brought us (and the past year) all together.",
+      "![](/news/holiday-party-2026-1.jpg)",
+      "![](/news/holiday-party-2026-2.jpg)",
+      "We also had games, several prizes, and, perhaps most true to this season, a toy and food drive for Minnesota families in need. 🎁We collected several items that are being delivered to families next week!",
+      "![](/news/holiday-party-2026-5.jpg)",
+      "Congrats, Ram, on your new shades!",
+      "![](/news/holiday-party-2026-4.jpg)",
+      "Thank you for these donations and for all who came out!",
+      "Thank you to [Monkey Island Ventures](https://www.monkeyislandventures.com/) for your St. Paul space, [Highway 55 Rental](https://www.55rental.com/) for the Blackjack table and Plinko board, and to [Stand With Crypto](https://www.standwithcrypto.org/) for sponsoring, as you have all year for our community gatherings.",
+      "Building community is a big emphasis of ours in 2027. At the party, we announced the new Member and Supporter program (more on this soon!) We signed up a handful of newcomers and look forward to seeing new faces and old regularly throughout 2027 (offline and online).",
+      "Until then, Merry Christmas and Happy New Year! 🎉",
+      "-MNblockchain",
+    ],
+  },
+  {
     slug: "spotlight-meetup-aug-31-red-flags",
     title: "How to Spot Red Flags in the Industry",
     date: "2026-08-31",
