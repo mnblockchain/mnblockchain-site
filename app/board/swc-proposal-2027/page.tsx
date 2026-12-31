@@ -16,7 +16,7 @@ const docs = [
   },
   {
     title: "SWC Proposal: Full Plan",
-    blurb: "Two pages: the overview, how we grow the community, and what partners get.",
+    blurb: "Three pages: the overview, how we grow the community, and what partners get.",
     file: "/board-docs/swc-proposal-2027.pdf",
   },
   {
