@@ -81,6 +81,7 @@ export default function EventsPage() {
                     />
                   )}
                 </div>
+                <Image src="/events/frankies.jpg" alt="A speaker presenting to a MNblockchain meetup at Frankie's Chicago Style" width={1000} height={563} className="h-auto w-full rounded-2xl object-cover" />
                 {nextEvent.learn.length > 0 && (
                 <div className="h-fit rounded-2xl border border-brand-blue/20 bg-brand-blue/5 p-6">
                   <p className="text-xs font-bold uppercase tracking-widest text-brand-blue">You&rsquo;ll Learn</p>

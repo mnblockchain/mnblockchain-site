@@ -63,12 +63,15 @@ export function EventSpeaker({
           </svg>
           Featured Speaker
         </p>
-        <p className="mt-1 font-heading text-lg font-bold text-navy-black">{name}</p>
-        {linkedin && (
-          <a href={linkedin} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-brand-blue underline">
-            LinkedIn profile
-          </a>
-        )}
+        <p className="mt-1 font-heading text-lg font-bold text-navy-black">
+          {linkedin ? (
+            <a href={linkedin} target="_blank" rel="noopener noreferrer" className="text-brand-blue underline">
+              {name}
+            </a>
+          ) : (
+            name
+          )}
+        </p>
         <p className="text-xs text-slate">{title}</p>
         {bio && <p className="mt-1 text-sm leading-relaxed text-slate">{bio}</p>}
         {companyLogo && (

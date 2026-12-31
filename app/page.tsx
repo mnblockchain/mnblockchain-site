@@ -99,7 +99,8 @@ export default function Home() {
               were removed; this card is what's left of it). */}
           <div className="relative mt-8 overflow-hidden rounded-3xl border border-slate-200 bg-cloud text-left shadow-sm">
             <div className="h-1.5 w-full bg-gradient-to-r from-brand-blue to-bitcoin-orange" />
-            <div className="p-8 sm:p-10">
+            <div className="grid gap-8 p-8 sm:p-10 md:grid-cols-2 md:items-center">
+            <div>
               <div className="inline-flex items-center gap-1.5 rounded-full bg-brand-blue/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-brand-blue">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="h-3.5 w-3.5">
                   <path d="M12 3.5l2.6 5.3 5.9.8-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.8z" />
@@ -128,6 +129,8 @@ export default function Home() {
                 linkedin={nextEvent.speakers[0].linkedin}
               />
             )}
+            </div>
+            <Image src="/events/frankies.jpg" alt="A speaker presenting to a MNblockchain meetup at Frankie's Chicago Style" width={1000} height={563} className="h-72 w-full rounded-2xl object-cover object-right md:h-full" />
             </div>
           </div>
         </div>
