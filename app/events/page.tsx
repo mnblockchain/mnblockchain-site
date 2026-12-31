@@ -77,6 +77,7 @@ export default function EventsPage() {
                       bio={nextEvent.speakers[0].bio}
                       photo={nextEvent.speakers[0].photo}
                       companyLogo={nextEvent.speakers[0].companyLogo}
+                      linkedin={nextEvent.speakers[0].linkedin}
                     />
                   )}
                 </div>

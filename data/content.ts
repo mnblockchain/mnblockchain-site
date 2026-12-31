@@ -13,12 +13,13 @@ export const nextEvent = {
   location: "Frankie's Chicago Style, New Hope, MN",
   description: "Derrik Savig presents our January Spotlight Meetup. Free and open to everyone.",
   learn: [] as string[],
-  speakers: [{ name: "Derrik Savig", title: "" }] as {
+  speakers: [{ name: "Derrik Savig", title: "", linkedin: "https://www.linkedin.com/in/derriksavig/" }] as {
     name: string;
     title: string;
     bio?: string;
     photo?: string;
     companyLogo?: string;
+    linkedin?: string;
   }[],
 };
 

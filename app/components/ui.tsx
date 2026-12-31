@@ -35,12 +35,14 @@ export function EventSpeaker({
   bio,
   photo,
   companyLogo,
+  linkedin,
 }: {
   name: string;
   title: string;
   bio?: string;
   photo?: string;
   companyLogo?: string;
+  linkedin?: string;
 }) {
   return (
     <div className="mt-6 flex items-start gap-4 overflow-hidden rounded-2xl border border-bitcoin-orange/30 bg-bitcoin-orange/5 p-4">
@@ -62,6 +64,11 @@ export function EventSpeaker({
           Featured Speaker
         </p>
         <p className="mt-1 font-heading text-lg font-bold text-navy-black">{name}</p>
+        {linkedin && (
+          <a href={linkedin} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-brand-blue underline">
+            LinkedIn profile
+          </a>
+        )}
         <p className="text-xs text-slate">{title}</p>
         {bio && <p className="mt-1 text-sm leading-relaxed text-slate">{bio}</p>}
         {companyLogo && (
