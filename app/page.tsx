@@ -1,3 +1,4 @@
+import FrankiesPhotos from "./components/FrankiesPhotos";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -130,7 +131,7 @@ export default function Home() {
               />
             )}
             </div>
-            <Image src="/events/frankies.jpg" alt="A speaker presenting to a MNblockchain meetup at Frankie's Chicago Style" width={1000} height={563} className="h-72 w-full rounded-2xl object-cover object-right md:h-full" />
+            <FrankiesPhotos />
             </div>
           </div>
         </div>
