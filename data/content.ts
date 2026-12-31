@@ -3,22 +3,17 @@
 // Keeping it in one file makes a content swap a data edit, not a design edit.
 
 export const nextEvent = {
-  title: "MNblockchain Holiday Party",
-  badge: "Holiday Party",
-  registerUrl: "https://www.eventbrite.com/e/2026-mnblockchain-community-holiday-party-tickets-2005225643880?aff=oddtdtcreator",
+  title: "Saving Main Street: The Blockchain Nobody Notices",
+  badge: "Spotlight Meetup",
+  registerUrl: "",
   registerLabel: "Register",
-  date: "2026-12-15T17:30:00-06:00" as string | null,
-  dateLabel: "Tuesday, December 15, 2026",
-  time: "5:30 PM - 9:00 PM CT",
-  location: "Vandalia Tower, 550 Vandalia St, Suite 231, St Paul, MN 55114",
-  description:
-    "Our year-end celebration is open to everyone. Come raise a glass with the Minnesota blockchain community, meet new people, and toast a great year. Bring a friend!",
-  learn: [
-    "Open to everyone, members and newcomers alike",
-    "A relaxed night of food, drinks, and conversation with Minnesota's builders and founders",
-    "Special treats for members, plus a chance to join the community on the night",
-  ],
-  speakers: [] as {
+  date: "2027-01-25T17:00:00-06:00" as string | null,
+  dateLabel: "Monday, January 25, 2027",
+  time: "5:00 PM - 8:00 PM CT, presentation at 6:00 PM",
+  location: "Frankie's Chicago Style, New Hope, MN",
+  description: "Derrik Savig presents our January Spotlight Meetup. Free and open to everyone.",
+  learn: [] as string[],
+  speakers: [{ name: "Derrik Savig", title: "" }] as {
     name: string;
     title: string;
     bio?: string;
