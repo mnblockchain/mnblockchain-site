@@ -9,7 +9,7 @@ const pizzas = [
 /** Venue photos: the storefront with three pizzas underneath. */
 export default function FrankiesPhotos() {
   return (
-    <div className="mx-auto w-full max-w-sm">
+    <div className="mx-auto w-full max-w-72">
       <Image src="/events/frankies-0.jpg" alt="Frankie's Chicago Style Bar and Restaurant storefront" width={597} height={335} className="h-auto w-full rounded-2xl" />
       <div className="mt-2 grid grid-cols-3 gap-2">
         {pizzas.map((p) => (
