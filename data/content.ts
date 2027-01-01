@@ -247,7 +247,6 @@ export const boardMembers = [
   { name: "Alex Schoephoerster", role: "Board Member", linkedin: "https://www.linkedin.com/in/alex-schoephoerster/", photo: "/team/alex-schoephoerster.png" },
   { name: "Rafael Mojden", role: "Board Member", linkedin: "https://www.linkedin.com/in/rafael-mojden-4a28211/", photo: "/team/rafael-mojden.jpg" },
   { name: "Matt Rogers", role: "Board Member", linkedin: "https://www.linkedin.com/in/matthew-abraham-rogers/", photo: "/team/matt-rogers.png" },
-  { name: "Ben-Collins Asongwe", role: "Board Member", linkedin: "https://www.linkedin.com/in/ben-collins-asongwe-1962358b/", photo: "/team/ben-collins-asongwe.jpg" },
   { name: "Andy Adams", role: "Board Member", linkedin: "https://www.linkedin.com/in/andrewdcadams/", photo: "/team/andy-adams.png" },
 ];
 
